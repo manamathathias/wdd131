@@ -1,0 +1,171 @@
+:root {
+  --ocean: #075985;
+  --water: #dff6ff;
+  --aqua: #16a6a1;
+  --ink: #15364a;
+  --paper: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background-color: #dff6ff;
+  background-image:
+    radial-gradient(ellipse 80% 170px at 15% 100%, #7dd3e955 0 48%, transparent 49%),
+    radial-gradient(ellipse 75% 145px at 78% 100%, #168bb433 0 48%, transparent 49%),
+    radial-gradient(ellipse 85% 190px at 48% 108%, #a6e5f477 0 48%, transparent 49%),
+    linear-gradient(180deg, #effcff 0%, #c9f0ff 58%, #a9e5f6 100%);
+  background-attachment: fixed;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header,
+main,
+footer {
+  width: min(100% - 2rem, 960px);
+  margin-inline: auto;
+}
+
+header {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  color: var(--paper);
+  background: linear-gradient(120deg, #075985, #087e9c);
+  border-radius: 1rem;
+  border-bottom: 0.5rem solid var(--aqua);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  width: 3rem;
+  height: 3rem;
+  flex: 0 0 3rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+header p {
+  max-width: 60ch;
+  margin-bottom: 0;
+}
+
+main {
+  padding-block: 1rem 2rem;
+}
+
+section {
+  margin-block: 1.25rem;
+  padding: 1.5rem;
+  background: var(--paper);
+  border-left: 0.35rem solid var(--aqua);
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 0.8rem #07598518;
+}
+
+h2 {
+  margin-top: 0;
+  color: var(--ocean);
+}
+
+h3,
+a {
+  color: var(--ocean);
+}
+
+code {
+  overflow-wrap: anywhere;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
+}
+
+.swatch {
+  padding: 1rem;
+  border: 1px solid #d7d0c3;
+  border-radius: 0.5rem;
+}
+
+.ocean {
+  color: white;
+  background: var(--ocean);
+}
+
+.water {
+  color: var(--ink);
+  background: var(--water);
+}
+
+.aqua {
+  color: #04313f;
+  background: var(--aqua);
+}
+
+.paper {
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.wireframes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+figure {
+  margin: 0;
+  padding: 1rem;
+  background: var(--water);
+  border-radius: 0.5rem;
+}
+
+figcaption {
+  margin-bottom: 0.75rem;
+  color: var(--ocean);
+  font-weight: bold;
+}
+
+pre {
+  margin: 0;
+  padding: 1rem;
+  overflow-x: auto;
+  color: var(--paper);
+  background: var(--ocean);
+  border-radius: 0.35rem;
+  font: 0.8rem/1.35 "Courier New", monospace;
+}
+
+footer {
+  padding: 0 0 2rem;
+  color: var(--ocean);
+  text-align: center;
+}
+
+@media (min-width: 700px) {
+  .wireframes {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}

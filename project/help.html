@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find computer learning tips, answers to common questions, and a form to save your computer training questions.">
+    <meta name="author" content="Mathias Abbas Nyako">
+    <title>Help | Computer Basics Training</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+
+            <a class="brand" href="index.html" aria-label="Computer Basics Training home">
+                <svg class="logo" viewBox="0 0 60 60" aria-hidden="true">
+                    <rect x="5" y="7" width="50" height="35" rx="5" fill="#075985"/>
+                    <rect x="10" y="12" width="40" height="25" rx="2" fill="#DFF6FF"/>
+                    <path d="M15 29 Q23 20 30 29 T45 29" fill="none" stroke="#16A6A1" stroke-width="3"/>
+                    <path d="M25 43 L22 50 H38 L35 43" fill="#075985"/>
+                    <path d="M17 52 H43" stroke="#075985" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M30 17 L30 25 M26 21 L30 25 L34 21" fill="none" stroke="#075985" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+
+                <span class="brand-text">
+                    <strong>Computer Basics</strong>
+                    <small>TRAINING</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="primary-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="lessons.html">Lessons</a>
+                <a href="help.html" class="active" aria-current="page">Help</a>
+                <a href="lessons.html" class="nav-button">Start Learning</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow">WE ARE HERE TO HELP YOU LEARN</span>
+                <h1>Need a little help?</h1>
+                <p>
+                    Learning something new takes practice. Explore the tips below
+                    or save a question about your computer learning journey.
+                </p>
+            </div>
+        </section>
+
+        <section class="section-padding help-section">
+            <div class="container help-grid">
+
+                <div class="help-information">
+
+                    <span class="eyebrow">LEARNING SUPPORT</span>
+                    <h2>Learn with confidence</h2>
+
+                    <p>
+                        Computer skills improve with patience and regular practice.
+                        You do not have to understand everything immediately.
+                        Begin with one topic, follow the instructions, and repeat
+                        the activity until you feel comfortable.
+                    </p>
+
+                    <article class="help-card">
+                        <div class="help-icon">📘</div>
+                        <h3>Start with the basics</h3>
+                        <p>
+                            If you are new to computers, begin with the Computer
+                            Fundamentals lesson before moving to more advanced tasks.
+                        </p>
+                    </article>
+
+                    <article class="help-card">
+                        <div class="help-icon">🔁</div>
+                        <h3>Practise more than once</h3>
+                        <p>
+                            Repeat activities such as creating folders, saving
+                            documents, and composing emails until the steps become familiar.
+                        </p>
+                    </article>
+
+                    <article class="help-card">
+                        <div class="help-icon">📝</div>
+                        <h3>Keep learning notes</h3>
+                        <p>
+                            Write down unfamiliar computer terms and the steps
+                            you followed to complete a task.
+                        </p>
+                    </article>
+
+                    <article class="help-card">
+                        <div class="help-icon">🛡️</div>
+                        <h3>Learn safely</h3>
+                        <p>
+                            Never share your passwords or verification codes.
+                            Practise with sample documents and trusted websites.
+                        </p>
+                    </article>
+
+                </div>
+
+                <div class="contact-panel">
+
+                    <span class="eyebrow">SAVE A QUESTION</span>
+                    <h2>What would you like to learn?</h2>
+
+                    <p>
+                        Complete this form to save your question in this browser.
+                    </p>
+
+                    <form id="help-form">
+
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input
+                                type="text"
+                                id="full-name"
+                                name="full-name"
+                                autocomplete="name"
+                                maxlength="80"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                autocomplete="email"
+                                maxlength="120"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="topic">Learning Topic</label>
+                            <select id="topic" name="topic" required>
+                                <option value="">Choose a topic</option>
+                                <option value="Computer Fundamentals">Computer Fundamentals</option>
+                                <option value="File Management">File and Folder Management</option>
+                                <option value="Email Skills">Email Skills</option>
+                                <option value="Internet Safety">Internet Safety</option>
+                                <option value="Documents">Working with Documents</option>
+                                <option value="Other">Other Question</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Question</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                maxlength="1000"
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="button button-primary submit-button">
+                            Save My Question
+                        </button>
+
+                        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+
+                        <p class="form-note">
+                            This demonstration stores your question in your browser.
+                            It does not send an email or transmit your information to a server.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section-padding faq-section">
+            <div class="container">
+
+                <div class="center-heading">
+                    <span class="eyebrow">COMMON QUESTIONS</span>
+                    <h2>Frequently asked questions</h2>
+                    <p>Helpful answers for people learning computer skills.</p>
+                </div>
+
+                <div class="faq-list">
+
+                    <details>
+                        <summary>Do I need previous computer experience?</summary>
+                        <p>
+                            No. The lessons are designed for beginners. You can start
+                            with the computer fundamentals lesson and learn gradually.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Do I need a particular computer?</summary>
+                        <p>
+                            Most lessons use common computer concepts and Windows examples.
+                            Some steps may look different on other operating systems.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Can I repeat the lessons?</summary>
+                        <p>
+                            Yes. You can revisit the lessons and repeat the activities
+                            whenever you need more practice.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>How can I remember what I learn?</summary>
+                        <p>
+                            Practise regularly, write down important steps, and try to
+                            complete simple computer tasks without looking at the instructions.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Does the question form send an email?</summary>
+                        <p>
+                            No. This learning project saves the question in the browser
+                            using localStorage. It does not send the question to an email
+                            address or website server.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="learning-tip-section">
+            <div class="container learning-tip">
+                <span class="tip-icon" aria-hidden="true">💡</span>
+                <div>
+                    <h2>Remember: progress comes through practice.</h2>
+                    <p>
+                        Choose one computer skill today, practise it carefully,
+                        and build on what you learn tomorrow.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="footer-brand">Computer Basics Training</a>
+                <p>Small lessons. More confidence.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="lessons.html">Lessons</a>
+                <a href="help.html">Help</a>
+                <a href="references.html">References</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="current-year"></span> Computer Basics Training.
+                Created by Mathias Abbas Nyako.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>

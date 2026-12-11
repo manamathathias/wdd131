@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Build confidence with computers through simple beginner-friendly lessons on computer basics, file management, email, internet safety, and documents.">
+    <meta name="author" content="Mathias Abbas Nyako">
+    <title>Home | Computer Basics Training</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+
+            <a class="brand" href="index.html" aria-label="Computer Basics Training home">
+                <svg class="logo" viewBox="0 0 60 60" aria-hidden="true">
+                    <rect x="5" y="7" width="50" height="35" rx="5" fill="#075985"/>
+                    <rect x="10" y="12" width="40" height="25" rx="2" fill="#DFF6FF"/>
+                    <path d="M15 29 Q23 20 30 29 T45 29" fill="none" stroke="#16A6A1" stroke-width="3"/>
+                    <path d="M25 43 L22 50 H38 L35 43" fill="#075985"/>
+                    <path d="M17 52 H43" stroke="#075985" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M30 17 L30 25 M26 21 L30 25 L34 21" fill="none" stroke="#075985" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+
+                <span class="brand-text">
+                    <strong>Computer Basics</strong>
+                    <small>TRAINING</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="primary-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="lessons.html">Lessons</a>
+                <a href="help.html">Help</a>
+                <a href="lessons.html" class="nav-button">Start Learning</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="eyebrow">YOUR DIGITAL SKILLS JOURNEY STARTS HERE</span>
+
+                    <h1>Small lessons.<br><span>More confidence.</span></h1>
+
+                    <p>
+                        Learn the computer skills you use every day.
+                        Follow simple instructions, practice useful tasks,
+                        and become more confident using technology.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="lessons.html" class="button button-primary">
+                            Explore Lessons
+                        </a>
+
+                        <a href="#popular-lessons" class="button button-outline">
+                            Browse Topics
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span aria-hidden="true">✓</span>
+                        Beginner-friendly learning at your own pace.
+                    </div>
+                </div>
+
+                <div class="hero-photo">
+                    <img src="images/computer-desk-800.webp"
+                         width="800" height="600"
+                         alt="A desk with a computer monitor, keyboard, and mouse">
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section-padding welcome-section">
+            <div class="container welcome-content">
+
+                <div>
+                    <span class="eyebrow">WELCOME TO COMPUTER BASICS TRAINING</span>
+                    <h2>Technology becomes easier when you learn one step at a time.</h2>
+                </div>
+
+                <p>
+                    You do not need advanced computer knowledge to get started.
+                    This learning space introduces everyday digital skills
+                    through clear explanations and practical activities.
+                    Whether you are learning to organize files, use email,
+                    or browse the internet safely, you can begin here.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="section-padding lessons-section" id="popular-lessons">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">LEARN SOMETHING USEFUL</span>
+                        <h2>Explore computer lessons</h2>
+                        <p>Choose a topic and start building your digital confidence.</p>
+                    </div>
+
+                    <a href="lessons.html" class="text-link">View all lessons →</a>
+                </div>
+
+                <form class="lesson-search" id="lesson-search" role="search">
+                    <label for="search-input">Find a computer lesson</label>
+
+                    <div class="search-control">
+                        <input
+                            type="search"
+                            id="search-input"
+                            name="search"
+                            placeholder="Try email, folders, internet safety..."
+                        >
+
+                        <button type="submit" class="button button-primary">
+                            Search
+                        </button>
+                    </div>
+
+                    <p id="search-feedback" class="form-feedback" aria-live="polite">
+                        Explore all six learning topics.
+                    </p>
+                </form>
+
+                <div class="lesson-grid">
+
+                    <article class="lesson-card" data-lesson-id="computer-fundamentals"
+                             data-search="computer fundamentals hardware software keyboard mouse desktop beginner">
+                        <div class="lesson-icon icon-blue" aria-hidden="true">💻</div>
+                        <span class="lesson-category">GETTING STARTED</span>
+                        <h3>Computer Fundamentals</h3>
+                        <p>Understand the basic parts of a computer and how they work together.</p>
+                        <a href="lessons.html#computer-fundamentals" class="card-link">
+                            Learn the basics →
+                        </a>
+                    </article>
+
+                    <article class="lesson-card" data-lesson-id="file-management"
+                             data-search="file folder management organize save rename find documents">
+                        <div class="lesson-icon icon-teal" aria-hidden="true">📁</div>
+                        <span class="lesson-category">ORGANIZATION</span>
+                        <h3>File and Folder Management</h3>
+                        <p>Learn to create folders, save files, rename documents, and find your work.</p>
+                        <a href="lessons.html#file-management" class="card-link">
+                            Organize your files →
+                        </a>
+                    </article>
+
+                    <article class="lesson-card" data-lesson-id="email-skills"
+                             data-search="email gmail send receive reply attachment communication">
+                        <div class="lesson-icon icon-purple" aria-hidden="true">✉️</div>
+                        <span class="lesson-category">COMMUNICATION</span>
+                        <h3>Email Skills</h3>
+                        <p>Write professional emails, reply to messages, and attach documents.</p>
+                        <a href="lessons.html#email-skills" class="card-link">
+                            Learn email skills →
+                        </a>
+                    </article>
+
+                    <article class="lesson-card" data-lesson-id="internet-safety"
+                             data-search="internet safety phishing suspicious links passwords secure browsing">
+                        <div class="lesson-icon icon-orange" aria-hidden="true">🔒</div>
+                        <span class="lesson-category">STAY PROTECTED</span>
+                        <h3>Internet Safety</h3>
+                        <p>Recognize suspicious messages, protect passwords, and browse more safely.</p>
+                        <a href="lessons.html#internet-safety" class="card-link">
+                            Browse safely →
+                        </a>
+                    </article>
+
+                    <article class="lesson-card" data-lesson-id="document-skills"
+                             data-search="documents microsoft word typing editing formatting saving printing">
+                        <div class="lesson-icon icon-blue" aria-hidden="true">📄</div>
+                        <span class="lesson-category">PRODUCTIVITY</span>
+                        <h3>Working with Documents</h3>
+                        <p>Create, edit, format, save, and organize basic computer documents.</p>
+                        <a href="lessons.html#document-skills" class="card-link">
+                            Create documents →
+                        </a>
+                    </article>
+
+                    <article class="lesson-card" data-lesson-id="practice"
+                             data-search="practice activities test computer skills exercises quiz beginner">
+                        <div class="lesson-icon icon-teal" aria-hidden="true">🎯</div>
+                        <span class="lesson-category">PUT IT INTO PRACTICE</span>
+                        <h3>Test Your Computer Skills</h3>
+                        <p>Try practical activities that help you apply what you have learned.</p>
+                        <a href="lessons.html#practice" class="card-link">
+                            Start practicing →
+                        </a>
+                    </article>
+
+                </div>
+
+                <p id="no-results" class="no-results" hidden>
+                    No lessons matched your search. Try another keyword.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="section-padding benefits-section">
+            <div class="container">
+
+                <div class="center-heading">
+                    <span class="eyebrow">A SIMPLE WAY TO LEARN</span>
+                    <h2>Build skills through practice</h2>
+                    <p>Learning computer skills does not have to be complicated.</p>
+                </div>
+
+                <div class="benefits-grid">
+
+                    <article class="benefit-card">
+                        <span class="benefit-number">01</span>
+                        <h3>Learn clearly</h3>
+                        <p>Read simple explanations that introduce one skill at a time.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span class="benefit-number">02</span>
+                        <h3>Practice actively</h3>
+                        <p>Follow practical steps and apply what you learn on your computer.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span class="benefit-number">03</span>
+                        <h3>Build confidence</h3>
+                        <p>Repeat useful activities and gradually become more independent.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container cta-content">
+                <div>
+                    <span class="eyebrow">YOUR NEXT STEP</span>
+                    <h2>Ready to improve your computer skills?</h2>
+                    <p>Choose your first lesson and begin learning today.</p>
+                </div>
+
+                <a href="lessons.html" class="button button-light">
+                    Start Learning →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="footer-brand">Computer Basics Training</a>
+                <p>Small lessons. More confidence.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="lessons.html">Lessons</a>
+                <a href="help.html">Help</a>
+                <a href="references.html">References</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="current-year"></span> Computer Basics Training.
+                Created by Mathias Abbas Nyako.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
